@@ -168,7 +168,7 @@ viewer.addEventListener('click',e=>{if(e.target===viewer){const r=viewer.getBoun
 #reviews .reviews-arrow:disabled{opacity:.38;cursor:default;background:transparent}
 #reviews .reviews-arrow svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2}
 @media(max-width:839px){#reviews .reviews-grid .review-card{flex-basis:calc((100% - 16px)/2)}}
-@media(max-width:599px){#reviews .reviews-carousel{grid-template-columns:repeat(2,48px);justify-content:center}#reviews .reviews-carousel .reviews-grid{grid-column:1/-1;grid-row:1}#reviews .reviews-arrow{grid-row:2}#reviews .reviews-grid .review-card{flex-basis:100%}}
+@media(max-width:599px){#reviews .reviews-carousel{grid-template-columns:minmax(0,1fr)}#reviews .reviews-arrow{display:none}#reviews .reviews-grid .review-card{flex-basis:88%}}
 @media(prefers-reduced-motion:reduce){#reviews .reviews-carousel .reviews-grid{scroll-behavior:auto}}
 </style>
 <script>
