@@ -71,13 +71,13 @@ def build(posts):
         cards.append(
             f'<article class="post-card"><time datetime="{p["date"]}">{d}.{mo}.{y}</time>'
             f'<h3>{html.escape(p["title"])}</h3><p>{html.escape(p["text"])}</p>'
-            f'<a href="{CHANNEL_URL}/{p["id"]}" data-channel target="_blank" rel="noopener noreferrer">Читать в канале ↗</a></article>')
+            f'<a href="{CHANNEL_URL}/{p["id"]}" data-channel target="_blank" rel="noopener noreferrer">Читать в канале <span class="ic" aria-hidden="true">↗</span></a></article>')
     return (
         '<section class="section channel-posts" id="channel" aria-labelledby="channel-title">'
         '<div class="split-head"><div><p class="eyebrow">Из Telegram-канала</p>'
         '<h2 id="channel-title">Поныть<br><em>по делу.</em></h2></div>'
         '<p>Короткие разборы о тревоге, самокритике и усталости, мини-практики и ответы на вопросы. '
-        f'<a href="{CHANNEL_URL}" data-channel target="_blank" rel="noopener noreferrer">Подписаться на канал ↗</a></p></div>'
+        f'<a href="{CHANNEL_URL}" data-channel target="_blank" rel="noopener noreferrer">Подписаться на канал <span class="ic" aria-hidden="true">↗</span></a></p></div>'
         f'<div class="posts-grid">{"".join(cards)}</div></section>'), len(cards)
 
 
