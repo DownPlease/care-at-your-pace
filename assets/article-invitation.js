@@ -20,7 +20,7 @@
   invite.querySelector('.invite-close').addEventListener('click', () => invite.close());
   invite.addEventListener('click', e => { if (e.target === invite) { const r = invite.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) invite.close(); } });
   invite.addEventListener('close', () => { if (previousFocus && previousFocus.isConnected) previousFocus.focus(); });
-  invite.querySelector('.invite-book').addEventListener('click', () => { invite.close(); document.querySelector('#article-booking [data-book="intro"]').click(); });
+  invite.querySelector('.invite-book').addEventListener('click', () => { invite.close(); document.querySelector('.cta [data-book="intro"]').click(); });
   function onScroll() {
     if (seen || booking.open || document.querySelector('dialog[open]')) return;
     const rect = body.getBoundingClientRect();
